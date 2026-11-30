@@ -3,8 +3,8 @@ module github.com/starfork/stargo/interceptor/ratelimit/redis
 go 1.26.4
 
 require (
-	github.com/redis/go-redis/v9 v9.23.0
-	github.com/starfork/stargo v1.1.18
+	github.com/redis/go-redis/v9 v9.24.1
+	github.com/starfork/stargo v1.1.19
 	google.golang.org/grpc v1.85.0
 )
 
@@ -23,8 +23,8 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
-	google.golang.org/genproto/googleapis/api v0.0.0-20261118221215-c8830f628b3f // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261118221215-c8830f628b3f // indirect
+	google.golang.org/genproto/googleapis/api v0.0.0-20261123191846-1e707ab9fbc2 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
 
