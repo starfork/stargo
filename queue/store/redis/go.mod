@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/redis/go-redis/v9 v9.24.1
-	github.com/starfork/stargo v1.1.19
+	github.com/starfork/stargo v1.1.20
 )
 
 require (
