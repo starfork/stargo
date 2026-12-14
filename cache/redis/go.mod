@@ -5,7 +5,7 @@ go 1.26.4
 require (
 	github.com/json-iterator/go v1.1.12
 	github.com/redis/go-redis/v9 v9.24.1
-	github.com/starfork/stargo v1.1.20
+	github.com/starfork/stargo v1.1.21
 )
 
 require (
@@ -14,7 +14,7 @@ require (
 	github.com/modern-go/reflect2 v1.0.2 // indirect
 	go.uber.org/atomic v1.12.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
 
 replace github.com/starfork/stargo => ../../
